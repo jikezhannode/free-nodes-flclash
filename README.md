@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->待自动更新<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 06:36<!-- /LAST_UPDATED -->
 
 ---
 
@@ -11,7 +11,11 @@
 以下区域由项目更新程序自动写入检测通过的节点。
 
 <!-- NODES_START -->
-暂无节点数据，请使用下方订阅地址获取最新节点。
+本次更新共收录 **Clash 节点 0 个**、**通用节点 1 个**（下方仅展示前 1 条预览，完整节点请使用订阅链接）：
+
+```text
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?security=tls&sni=fi-reserv.alderfield.apruxdomain.xyz#%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29
+```
 <!-- NODES_END -->
 
 ---
