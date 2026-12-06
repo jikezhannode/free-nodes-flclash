@@ -34,13 +34,13 @@ ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#%F0%9F%87%BA%F0%9F%
 ### Clash / Mihomo
 
 ```text
-https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/clash.yaml
+https://fastly.jsdelivr.net/gh/jikezhannode/free-nodes-flclash@main/sub/lxhei.top.yaml
 ```
 
 ### Base64 通用订阅
 
 ```text
-https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/base64.txt
+https://fastly.jsdelivr.net/gh/jikezhannode/free-nodes-flclash@main/sub/base64.txt
 ```
 
 ---
@@ -140,8 +140,8 @@ https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/base6
 ## 项目地址
 
 - **GitHub 仓库：** https://github.com/jikezhannode/free-nodes-flclash
-- **Clash 订阅：** https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/clash.yaml
-- **Base64 订阅：** https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/base64.txt
+- **Clash 订阅：** https://fastly.jsdelivr.net/gh/jikezhannode/free-nodes-flclash@main/sub/lxhei.top.yaml
+- **Base64 订阅：** https://fastly.jsdelivr.net/gh/jikezhannode/free-nodes-flclash@main/sub/base64.txt
 - **在线导入页面：** https://jikezhannode.github.io/free-nodes-flclash/import.html
 
 <sub>Free Nodes Project</sub>
