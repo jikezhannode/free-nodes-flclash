@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 07:37<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 07:43<!-- /LAST_UPDATED -->
 
 ---
 
@@ -14,16 +14,16 @@
 本次更新共收录 **Clash 节点 20 个**、**通用节点 20 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
 
 ```text
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=grpc&mode=gun&serviceName=9de69a52a650&packetEncoding=none&sni=b1fca7g.pl11.hopnode.icu&fp=chrome&sid=761e084bfa7e0c78&pbk=IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ#%F0%9F%87%B5%F0%9F%87%B1PL_1
-vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=xudp&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto&encryption=none#%F0%9F%87%B7%F0%9F%87%BARU_1
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=firefox&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC%2B%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9IT_2
-trojan://5GLNLmNZFM@159.194.246.98:2083?sni=159.194.246.98&type=tcp&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_7
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@3e043ex.de40.hopnode.icu:443?security=reality&type=xhttp&path=%2F9af41b71538f&packetEncoding=xudp&sni=3e043ex.de40.hopnode.icu&fp=chrome&sid=8c69d2534718cd95&pbk=AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk&mode=auto&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@188.190.23.120:443?security=reality&type=grpc&mode=gun&serviceName=fbc9077ac9ef&packetEncoding=xudp&sni=6484e3g.ch3.nodegate.club&fp=firefox&sid=f385d1e19e771e35&pbk=KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI#%F0%9F%87%A8%F0%9F%87%ADCH_1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%F0%9F%87%AE%F0%9F%87%B9IT_5
+vless://0d61c3c3-580b-4c3d-9a87-e8ba1f463b90@g.ferdolans.loc.cc:80?security=none&type=ws&path=%2Fferdolans7&host=ferdolans7.gcorecdn.com&packetEncoding=xudp&encryption=none#US%20VLESS-36%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-51%20%7C%20free-nodes
+hysteria2://2c366360-0333-4738-9423-6d5b378e3594@45.196.221.231:52891?insecure=1&sni=iosapps.itunes.apple.com#HK%20HY2-28%20%7C%20free-nodes
+vless://80594c83-d684-48e5-a5fc-ee08fcba622c@104.18.32.1:443?security=tls&type=ws&path=%2Fvless-cf-ws&host=vless.kingdudu.top&packetEncoding=xudp&sni=vless.kingdudu.top&fp=chrome#JP%20VLESS-27%20%7C%20free-nodes
+trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#TW%20TROJAN-29%20%7C%20free-nodes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#%E5%BE%B7%E5%9B%BD%2B%E9%98%BF%E9%87%8C%E4%BA%91
+vless://b4887bab-f981-43d3-8d74-43390cc7bc10@92.243.74.21:443?security=reality&type=tcp&packetEncoding=xudp&sni=gm2.omgcloud.ru&fp=edge&flow=xtls-rprx-vision&pbk=dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw#DE%20VLESS-23%20%7C%20free-nodes
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%E6%9C%AA%E7%9F%A5%20VLESS-02%20%7C%20free-nodes
+hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.17.92:51993?insecure=1&sni=api.push.apple.com#US%20HY2-40%20%7C%20free-nodes
 ```
 <!-- NODES_END -->
 
