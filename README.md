@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 07:21<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 07:33<!-- /LAST_UPDATED -->
 
 ---
 
@@ -11,19 +11,19 @@
 以下区域由项目更新程序自动写入检测通过的节点。
 
 <!-- NODES_START -->
-本次更新共收录 **Clash 节点 12 个**、**通用节点 12 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
+本次更新共收录 **Clash 节点 20 个**、**通用节点 20 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
 
 ```text
-vless://e7fcb8cf-318b-0002-bf77-890dda2ca769@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=key-master-saver.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none#%E7%91%9E%E5%85%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999#%E6%96%B0%E8%A5%BF%E5%85%B0
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%E6%96%B0%E8%A5%BF%E5%85%B0
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9IT_2
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@fin1.nfnpx.online:443?security=reality&type=tcp&packetEncoding=xudp&sni=fin1.nfnpx.online&fp=firefox&flow=xtls-rprx-vision&sid=c47eebaddf019503&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4#%F0%9F%87%AB%F0%9F%87%AEFI_2
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC%2B%E4%B8%9C%E4%BA%AC%E9%83%BDAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My4yNzoxOTk5OQ==#%E6%96%B0%E8%A5%BF%E5%85%B0
-vless://792adb6f-cf3d-0001-92a7-018295ec24e6@94.228.222.89:443?security=reality&type=tcp&packetEncoding=xudp&sni=key-master-saver.com&fp=chrome&flow=xtls-rprx-vision&sid=1c3e8241a8743df9&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&encryption=none#%E8%8D%B7%E5%85%B0
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=tcp&packetEncoding=xudp&sni=3dbd67t.pl11.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=9f1abc4b96082001&pbk=wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc&encryption=none#%E7%BE%8E%E5%9B%BD
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?encryption=none&security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD%2BXerox
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=firefox&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@nl2.nfnpx.online:443?security=reality&type=raw&packetEncoding=xudp&sni=nl2.nfnpx.online&fp=firefox&flow=xtls-rprx-vision&sid=76fcb5564b425e62&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I#%F0%9F%87%B3%F0%9F%87%B1NL_9
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=xudp&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto&encryption=none#%F0%9F%87%B7%F0%9F%87%BARU_1
+vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@5k7bjl.edge-assets.ru:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2F4x3hls9l%2Fsync%2F&host=5k7bjl.edge-assets.ru&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=5k7bjl.edge-assets.ru&fp=chrome&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22scMaxEachPostBytes%22%3A16384%2C%22scMinPostsIntervalMs%22%3A15%2C%22xmux%22%3A%7B%22maxConnections%22%3A%228%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%7D%7D&encryption=none#%F0%9F%87%AB%F0%9F%87%AEFI_3
+vless://ca416814-a49f-4994-8558-b0475df6b217@46.8.220.11:443?security=reality&type=tcp&packetEncoding=xudp&sni=tvsportslive.fr&fp=chrome&sid=4a6efd81&pbk=xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q&encryption=none#%F0%9F%87%AB%F0%9F%87%B7FR_4
+hysteria2://2c366360-0333-4738-9423-6d5b378e3594@45.196.221.231:50568?insecure=1&sni=iosapps.itunes.apple.com#%F0%9F%87%AD%F0%9F%87%B0HK_5
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?security=tls&type=xhttp&path=%2F&packetEncoding=xudp&alpn=h2&sni=4c922a45.ferrin.uk&fp=firefox&mode=auto#%F0%9F%87%B3%F0%9F%87%B1NL_6
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@ger10.starmy.store:443?&security=reality&flow=xtls-rprx-vision&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&sid=7a0120ca0e48b68d&fp=chrome&sni=ger10.starmy.store&type=tcp&headerType=none&host=ger10.starmy.store&path=%2F#%E5%BE%B7%E5%9B%BD
 ```
 <!-- NODES_END -->
 
