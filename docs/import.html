@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>正在拉起客户端...</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; padding: 60px 20px; color: #333; }
+    a { display: inline-block; margin-top: 20px; padding: 12px 28px; background: #2563eb; color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h3>正在尝试一键导入订阅...</h3>
+  <p>如果未自动弹出客户端，请点击下方按钮手动拉起：</p>
+  <a id="btn" href="#">点击一键导入</a>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const app = params.get("app");
+    const rawBase = "https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub";
+
+    let target = "";
+    if (app === "clash") {
+      // 兼容 FlClash / Clash Verge / Clash Meta / Mihomo
+      target = "clash://install-config?url=" + encodeURIComponent(rawBase + "/clash.yaml") + "&name=FreeNodes";
+    } else if (app === "sr") {
+      // Shadowrocket 小火箭
+      target = "shadowrocket://add/sub://" + btoa(rawBase + "/base64.txt") + "?remark=FreeNodes";
+    }
+
+    if (target) {
+      document.getElementById("btn").href = target;
+      window.location.href = target;
+    }
+  </script>
+</body>
+</html>
