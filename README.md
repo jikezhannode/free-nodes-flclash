@@ -50,6 +50,13 @@ https://raw.githubusercontent.com/jikezhannode/free-nodes-flclash/main/sub/base6
 - **Clash / FlClash：** [一键导入](https://jikezhannode.github.io/free-nodes-flclash/import.html?app=clash)
 - **Shadowrocket：** [一键导入](https://jikezhannode.github.io/free-nodes-flclash/import.html?app=sr)
 
+### 扫码导入
+
+| FlClash / Clash Verge | Shadowrocket（小火箭） |
+| :---: | :---: |
+| <img src="./sub/qr-clash.png" width="180" alt="Clash 扫码导入" /> | <img src="./sub/qr-shadowrocket.png" width="180" alt="小火箭扫码导入" /> |
+
+
 ---
 
 ## 客户端下载
