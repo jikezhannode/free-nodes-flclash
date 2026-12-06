@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 06:41<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 06:48<!-- /LAST_UPDATED -->
 
 ---
 
@@ -11,7 +11,7 @@
 以下区域由项目更新程序自动写入检测通过的节点。
 
 <!-- NODES_START -->
-本次更新共收录 **Clash 节点 0 个**、**通用节点 27 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
+本次更新共收录 **Clash 节点 22 个**、**通用节点 27 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
 
 ```text
 vmess://eyJ2IjogIjIiLCAicHMiOiAi5pu05paw5LqOOjAyLTA3IDA0OjAwIC1ieSAtIOS7peS4i+iKgueCueS4jeiuoea1gemHjyIsICJhZGQiOiAi5L2/55So5YmN6K6w5b6X5pu05paw6K6i6ZiFIiwgInBvcnQiOiAiMCIsICJpZCI6ICI2YTNiY2MwOC05Yzc3LTRjMDItODQ0Yi00YTY5NGM0ZjJmZWEiLCAiYWlkIjogIjAiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiJ9

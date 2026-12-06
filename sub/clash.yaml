@@ -22,6 +22,240 @@ proxies:
   port: 1082
   cipher: aes-256-gcm
   password: none
+- name: 更新于:02-07 04:00 -by - 以下节点不计流量
+  type: vmess
+  server: 使用前记得更新订阅
+  port: 0
+  uuid: 6a3bcc08-9c77-4c02-844b-4a694c4f2fea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: /freefq - 俄罗斯  1
+  type: ss
+  server: 185.242.86.156
+  port: 54170
+  cipher: chacha20-ietf-poly1305
+  password: 36ZCHeabUSfKjfQEvJ4HDV
+  udp: true
+- name: /freefq - 印度  2
+  type: vmess
+  server: 202.78.162.5
+  port: 443
+  uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@forwardv2ray
+    headers:
+      Host: irsoft.sytes.net
+- name: /freefq - 美国CloudFlare公司CDN节点 4
+  type: vmess
+  server: www.darkroom.lol
+  port: 8080
+  uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: www.darkroom.lol
+- name: /freefq - 波兰  5
+  type: ss
+  server: 193.243.147.128
+  port: 40368
+  cipher: aes-256-gcm
+  password: 7BcLdsO1WweoGD0X
+  udp: true
+- name: /freefq - 美国CloudFlare公司CDN节点 6
+  type: vmess
+  server: server31.beheshtbaneh.com
+  port: 8880
+  uuid: 4154143c-bbba-47a4-9f79-c2ed087cbcc9
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: server31.beheshtbaneh.com
+- name: /freefq - 广东省移动 7
+  type: vmess
+  server: data-us-v1.shwjfkw.cn
+  port: 20401
+  uuid: b1478e24-4916-3abe-8f17-15931012ecbe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /debian
+    headers:
+      Host: data-us-v1.shwjfkw.cn
+- name: /freefq - 广东省江门市移动 8
+  type: ss
+  server: service.ouluyun9803.com
+  port: 20003
+  cipher: chacha20-ietf-poly1305
+  password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2
+  udp: true
+- name: /freefq - 美国CloudFlare公司CDN节点 9
+  type: vmess
+  server: 104.21.82.183
+  port: 8880
+  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: server26.beheshtbaneh.com
+- name: /freefq - 广东省江门市移动 11
+  type: ss
+  server: service.ouluyun9803.com
+  port: 26667
+  cipher: chacha20-ietf-poly1305
+  password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2
+  udp: true
+- name: /freefq - 广东省江门市移动 12
+  type: ss
+  server: service.ouluyun9803.com
+  port: 20005
+  cipher: chacha20-ietf-poly1305
+  password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2
+  udp: true
+- name: /freefq - 美国Fastly全球Anycast节点 13
+  type: vmess
+  server: gov.uk
+  port: 443
+  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /77848824
+    headers:
+      Host: zheshiscp.com
+- name: /freefq - 美国CloudFlare节点 14
+  type: vmess
+  server: server32.beheshtbaneh.com
+  port: 8880
+  uuid: 044ba8ed-7285-472a-bc14-fb91dc6be4c9
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: server32.beheshtbaneh.com
+- name: 美国+纽约(Prudential
+  type: hysteria2
+  server: 48.102.142.245
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  skip-cert-verify: true
+  sni: fi-reserv.alderfield.apruxdomain.xyz
+- name: 塞舌尔
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+- name: 新西兰
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 新西兰 2
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 欧盟
+  type: vless
+  server: bdc5a0t.lt3.h1clayd.click
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 爱沙尼亚
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: 新西兰 3
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 新西兰 4
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 塞舌尔 2
+  type: vless
+  server: 196.242.3.9
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -30,10 +264,53 @@ proxy-groups:
   - '⚡ 黑曜网络稳定专线: lxhei.top'
   - '🌐 极客站教程与工具: jikezhan.xyz'
   - '🍎 免费美区AppleID: jikezhan.xyz/apple-id'
+  - 更新于:02-07 04:00 -by - 以下节点不计流量
+  - /freefq - 俄罗斯  1
+  - /freefq - 印度  2
+  - /freefq - 美国CloudFlare公司CDN节点 4
+  - /freefq - 波兰  5
+  - /freefq - 美国CloudFlare公司CDN节点 6
+  - /freefq - 广东省移动 7
+  - /freefq - 广东省江门市移动 8
+  - /freefq - 美国CloudFlare公司CDN节点 9
+  - /freefq - 广东省江门市移动 11
+  - /freefq - 广东省江门市移动 12
+  - /freefq - 美国Fastly全球Anycast节点 13
+  - /freefq - 美国CloudFlare节点 14
+  - 美国+纽约(Prudential
+  - 塞舌尔
+  - 新西兰
+  - 新西兰 2
+  - 欧盟
+  - 爱沙尼亚
+  - 新西兰 3
+  - 新西兰 4
+  - 塞舌尔 2
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - DIRECT
+  - 更新于:02-07 04:00 -by - 以下节点不计流量
+  - /freefq - 俄罗斯  1
+  - /freefq - 印度  2
+  - /freefq - 美国CloudFlare公司CDN节点 4
+  - /freefq - 波兰  5
+  - /freefq - 美国CloudFlare公司CDN节点 6
+  - /freefq - 广东省移动 7
+  - /freefq - 广东省江门市移动 8
+  - /freefq - 美国CloudFlare公司CDN节点 9
+  - /freefq - 广东省江门市移动 11
+  - /freefq - 广东省江门市移动 12
+  - /freefq - 美国Fastly全球Anycast节点 13
+  - /freefq - 美国CloudFlare节点 14
+  - 美国+纽约(Prudential
+  - 塞舌尔
+  - 新西兰
+  - 新西兰 2
+  - 欧盟
+  - 爱沙尼亚
+  - 新西兰 3
+  - 新西兰 4
+  - 塞舌尔 2
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
