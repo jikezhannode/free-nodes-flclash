@@ -4,68 +4,46 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: '⚡ 黑曜稳定专线: lxhei.top'
+- name: 📢 免费测试｜高速用黑曜
+  type: ss
+  server: 127.0.0.1
+  port: 1079
+  cipher: aes-256-gcm
+  password: none
+- name: '⚡ 黑曜专线: lxhei.top'
   type: ss
   server: 127.0.0.1
   port: 1080
   cipher: aes-256-gcm
   password: none
-- name: '🌐 极客教程工具: jikezhan.xyz'
+- name: '🌐 极客站: jikezhan.xyz'
   type: ss
   server: 127.0.0.1
   port: 1081
   cipher: aes-256-gcm
   password: none
-- name: '🍎 免费AppleID: jikezhan.xyz/apple-id'
+- name: '🍎 美区ID: jikezhan.xyz'
   type: ss
   server: 127.0.0.1
   port: 1082
   cipher: aes-256-gcm
   password: none
-- name: 🇮🇹IT_2
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮FI_2
+- name: 🇵🇱PL_1
   type: vless
-  server: fin1.nfnpx.online
+  server: 153.56.231.249
   port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
+  servername: b1fca7g.pl11.hopnode.icu
+  client-fingerprint: chrome
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-- name: 日本+东京都Amazon数据中心
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-- name: 🇳🇱NL_9
-  type: vless
-  server: nl2.nfnpx.online
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: nl2.nfnpx.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  network: raw
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
 - name: 🇷🇺RU_1
   type: vless
   server: 48.102.213.255
@@ -77,62 +55,6 @@ proxies:
   servername: ru1.meowcat.me
   client-fingerprint: chrome
   network: xhttp
-- name: 🇫🇮FI_3
-  type: vless
-  server: 5k7bjl.edge-assets.ru
-  port: 443
-  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 5k7bjl.edge-assets.ru
-  client-fingerprint: chrome
-  network: xhttp
-- name: 🇫🇷FR_4
-  type: vless
-  server: 46.8.220.11
-  port: 443
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tvsportslive.fr
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: 4a6efd81
-- name: 🇭🇰HK_5
-  type: hysteria2
-  server: 45.196.221.231
-  port: 50568
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-- name: 🇳🇱NL_6
-  type: vless
-  server: 196.240.4.22
-  port: 443
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 4c922a45.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-- name: 德国
-  type: vless
-  server: ger10.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: ger10.starmy.store
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
 - name: 塞舌尔
   type: vless
   server: 196.242.3.9
@@ -146,102 +68,40 @@ proxies:
   reality-opts:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
     short-id: 81aa48dc17a132ee
-- name: 美国+Xerox
+- name: 塞舌尔 2
   type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bdc5a0t.lt1.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-- name: 🇺🇸US_5
-  type: vless
-  server: 164.5.225.118
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: 16b245t.us15.safetunn.shop
+  servername: api-v1-6b10251e.vmagnum.win
   client-fingerprint: firefox
-  reality-opts:
-    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
-    short-id: 3cf39a81d92c6ad4
-- name: 🇺🇸US_7
-  type: vless
-  server: 164.5.225.119
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- name: 日本+东京都Amazon数据中心
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
-  tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 16b245t.us15.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
-    short-id: 3cf39a81d92c6ad4
-- name: 🇮🇹IT_4
+  sni: hk.catxstar.com
+- name: 🇮🇹IT_2
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪DE_2
-  type: vless
-  server: vde.b.qaz.it.com
-  port: 9543
-  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+- name: 🇫🇷FR_7
+  type: trojan
+  server: 159.194.246.98
+  port: 2083
+  password: 5GLNLmNZFM
   udp: true
-  tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-- name: 🇫🇮FI_1
-  type: vless
-  server: 153.56.231.190
-  port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 3312eax.fi20.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc
-    short-id: cb695ffa6f1d4924
-  network: xhttp
-- name: 🇩🇪DE_3
-  type: hysteria2
-  server: 48.102.130.17
-  port: 443
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  skip-cert-verify: true
-  sni: de2.substituteme.space
-- name: 🇺🇸US_8
-  type: vless
-  server: g.ferdolans.loc.cc
-  port: 80
-  uuid: 0d61c3c3-580b-4c3d-9a87-e8ba1f463b90
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ferdolans7
-    headers:
-      Host: ferdolans7.gcorecdn.com
+  sni: 159.194.246.98
 - name: 🇩🇪DE_1
   type: vless
   server: 3e043ex.de40.hopnode.icu
@@ -256,57 +116,176 @@ proxies:
     public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
     short-id: 8c69d2534718cd95
   network: xhttp
+- name: 🇨🇭CH_1
+  type: vless
+  server: 188.190.23.120
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 6484e3g.ch3.nodegate.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fbc9077ac9ef
+- name: 🇮🇹IT_5
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 德国
+  type: vless
+  server: ger10.starmy.store
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: ger10.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+- name: 🇫🇮FI_3
+  type: vless
+  server: 5k7bjl.edge-assets.ru
+  port: 443
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 5k7bjl.edge-assets.ru
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🇺🇸US_10
+  type: hysteria2
+  server: 108.181.17.92
+  port: 51993
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  skip-cert-verify: true
+  sni: api.push.apple.com
+- name: 美国+Xerox
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 🇵🇱PL_3
+  type: hysteria2
+  server: pl-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  skip-cert-verify: true
+  sni: pl-reserv.alderfield.apruxdomain.xyz
+- name: 🇩🇪DE_3
+  type: hysteria2
+  server: 48.102.130.17
+  port: 443
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  skip-cert-verify: true
+  sni: de2.substituteme.space
+- name: 🇭🇰HK_3
+  type: hysteria2
+  server: 45.196.221.231
+  port: 52891
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+- name: 🇬🇧GB_1
+  type: trojan
+  server: 159.194.246.98
+  port: 2095
+  password: 5GLNLmNZFM
+  udp: true
+  skip-cert-verify: true
+  sni: 159.194.246.98
+- name: 🇫🇮FI_1
+  type: vless
+  server: 153.56.231.190
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 3312eax.fi20.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc
+    short-id: cb695ffa6f1d4924
+  network: xhttp
+- name: 🇭🇰HK_4
+  type: hysteria2
+  server: 45.196.221.231
+  port: 51463
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - '⚡ 黑曜稳定专线: lxhei.top'
-  - '🌐 极客教程工具: jikezhan.xyz'
-  - '🍎 免费AppleID: jikezhan.xyz/apple-id'
-  - 🇮🇹IT_2
-  - 🇫🇮FI_2
-  - 日本+东京都Amazon数据中心
-  - 🇳🇱NL_9
+  - 📢 免费测试｜高速用黑曜
+  - '⚡ 黑曜专线: lxhei.top'
+  - '🌐 极客站: jikezhan.xyz'
+  - '🍎 美区ID: jikezhan.xyz'
+  - 🇵🇱PL_1
   - 🇷🇺RU_1
-  - 🇫🇮FI_3
-  - 🇫🇷FR_4
-  - 🇭🇰HK_5
-  - 🇳🇱NL_6
-  - 德国
   - 塞舌尔
-  - 美国+Xerox
-  - 🇺🇸US_5
-  - 🇺🇸US_7
-  - 🇮🇹IT_4
-  - 🇩🇪DE_2
-  - 🇫🇮FI_1
-  - 🇩🇪DE_3
-  - 🇺🇸US_8
+  - 塞舌尔 2
+  - 日本+东京都Amazon数据中心
+  - 🇮🇹IT_2
+  - 🇫🇷FR_7
   - 🇩🇪DE_1
+  - 🇨🇭CH_1
+  - 🇮🇹IT_5
+  - 德国
+  - 🇫🇮FI_3
+  - 🇺🇸US_10
+  - 美国+Xerox
+  - 🇵🇱PL_3
+  - 🇩🇪DE_3
+  - 🇭🇰HK_3
+  - 🇬🇧GB_1
+  - 🇫🇮FI_1
+  - 🇭🇰HK_4
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇮🇹IT_2
-  - 🇫🇮FI_2
-  - 日本+东京都Amazon数据中心
-  - 🇳🇱NL_9
+  - 🇵🇱PL_1
   - 🇷🇺RU_1
-  - 🇫🇮FI_3
-  - 🇫🇷FR_4
-  - 🇭🇰HK_5
-  - 🇳🇱NL_6
-  - 德国
   - 塞舌尔
-  - 美国+Xerox
-  - 🇺🇸US_5
-  - 🇺🇸US_7
-  - 🇮🇹IT_4
-  - 🇩🇪DE_2
-  - 🇫🇮FI_1
-  - 🇩🇪DE_3
-  - 🇺🇸US_8
+  - 塞舌尔 2
+  - 日本+东京都Amazon数据中心
+  - 🇮🇹IT_2
+  - 🇫🇷FR_7
   - 🇩🇪DE_1
+  - 🇨🇭CH_1
+  - 🇮🇹IT_5
+  - 德国
+  - 🇫🇮FI_3
+  - 🇺🇸US_10
+  - 美国+Xerox
+  - 🇵🇱PL_3
+  - 🇩🇪DE_3
+  - 🇭🇰HK_3
+  - 🇬🇧GB_1
+  - 🇫🇮FI_1
+  - 🇭🇰HK_4
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
