@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 07:43<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-07 08:00<!-- /LAST_UPDATED -->
 
 ---
 
@@ -14,16 +14,16 @@
 本次更新共收录 **Clash 节点 20 个**、**通用节点 20 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
 
 ```text
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#%E5%A1%9E%E8%88%8C%E5%B0%94
-vless://0d61c3c3-580b-4c3d-9a87-e8ba1f463b90@g.ferdolans.loc.cc:80?security=none&type=ws&path=%2Fferdolans7&host=ferdolans7.gcorecdn.com&packetEncoding=xudp&encryption=none#US%20VLESS-36%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-51%20%7C%20free-nodes
-hysteria2://2c366360-0333-4738-9423-6d5b378e3594@45.196.221.231:52891?insecure=1&sni=iosapps.itunes.apple.com#HK%20HY2-28%20%7C%20free-nodes
+vless://2af77824-f83d-4f50-9dd0-560bb6e7cd45@107.172.214.195:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=academy.nvidia.com&fp=firefox&pbk=jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo&type=tcp&headerType=none&host=academy.nvidia.com&path=%2F#US%20VLESS-58%20%7C%20free-nodes
 vless://80594c83-d684-48e5-a5fc-ee08fcba622c@104.18.32.1:443?security=tls&type=ws&path=%2Fvless-cf-ws&host=vless.kingdudu.top&packetEncoding=xudp&sni=vless.kingdudu.top&fp=chrome#JP%20VLESS-27%20%7C%20free-nodes
-trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#TW%20TROJAN-29%20%7C%20free-nodes
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#%E5%BE%B7%E5%9B%BD%2B%E9%98%BF%E9%87%8C%E4%BA%91
-vless://b4887bab-f981-43d3-8d74-43390cc7bc10@92.243.74.21:443?security=reality&type=tcp&packetEncoding=xudp&sni=gm2.omgcloud.ru&fp=edge&flow=xtls-rprx-vision&pbk=dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw#DE%20VLESS-23%20%7C%20free-nodes
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%E6%9C%AA%E7%9F%A5%20VLESS-02%20%7C%20free-nodes
-hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.17.92:51993?insecure=1&sni=api.push.apple.com#US%20HY2-40%20%7C%20free-nodes
+vless://e7fcb8cf-318b-0002-bf77-890dda2ca769@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=key-master-saver.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&type=tcp&headerType=none#%E7%91%9E%E5%85%B8
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?insecure=1&sni=de-reserv.alderfield.apruxdomain.xyz#DE%20HY2-43%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%E6%9C%AA%E7%9F%A5%20SS-06%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%E6%9C%AA%E7%9F%A5%20SS-04%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-54%20%7C%20free-nodes
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?security=reality&type=grpc&mode=gun&serviceName=9de69a52a650&packetEncoding=none&sni=b1fca7g.pl11.hopnode.icu&fp=chrome&sid=761e084bfa7e0c78&pbk=IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ#%E6%9C%AA%E7%9F%A5%20VLESS-19%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#%E6%9C%AA%E7%9F%A5%20SS-05%20%7C%20free-nodes
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@media-pl2.starmy.store:443?security=reality&type=tcp&packetEncoding=xudp&sni=pl2.nfnpx.online&fp=firefox&flow=xtls-rprx-vision&sid=c47eebaddf019503&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-44%20%7C%20free-nodes
 ```
 <!-- NODES_END -->
 
