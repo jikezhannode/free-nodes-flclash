@@ -22,70 +22,130 @@ proxies:
   port: 1082
   cipher: aes-256-gcm
   password: none
-- name: 未知 SS-01 | free-nodes
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 未知 HY2-42 | free-nodes
-  type: hysteria2
-  server: pl-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  skip-cert-verify: true
-  sni: pl-reserv.alderfield.apruxdomain.xyz
-- name: 未知 VLESS-46 | free-nodes
+- name: 未知 VLESS-02 | free-nodes
   type: vless
-  server: 188.190.23.120
+  server: 196.196.148.227
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 6484e3g.ch3.nodegate.club
+  servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
   reality-opts:
-    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
-    short-id: f385d1e19e771e35
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fbc9077ac9ef
-- name: HK HY2-28 | free-nodes
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: DE HY2-16 | free-nodes
   type: hysteria2
-  server: 45.196.221.231
-  port: 52891
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-- name: 未知 VLESS-10 | free-nodes
-  type: vless
-  server: 177.3.209.36
+  server: 48.102.130.17
   port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  skip-cert-verify: true
+  sni: de2.substituteme.space
+- name: DE VLESS-14 | free-nodes
+  type: vless
+  server: vde.b.qaz.it.com
+  port: 9543
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: se3.mmgse.dynv6.net
+  flow: xtls-rprx-vision
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+- name: 未知 VLESS-22 | free-nodes
+  type: vless
+  server: 196.240.4.22
+  port: 443
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 4c922a45.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+- name: 爱沙尼亚
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: 🇺🇸US_12
+  type: vless
+  server: ssss.22299999.xyz
+  port: 443
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ssss.22299999.xyz
+  client-fingerprint: android
+  network: xhttp
+- name: US HY2-40 | free-nodes
+  type: hysteria2
+  server: 108.181.17.92
+  port: 51993
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  skip-cert-verify: true
+  sni: api.push.apple.com
+- name: JP VLESS-27 | free-nodes
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vless.kingdudu.top
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws-direct-se3
+    path: /vless-cf-ws
     headers:
-      Host: se3.mmgse.dynv6.net
-- name: RU VLESS-45 | free-nodes
+      Host: vless.kingdudu.top
+- name: 🇫🇷FR_5
   type: vless
-  server: 5k7bjl.edge-assets.ru
-  port: 443
-  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  server: 78.17.208.185
+  port: 8444
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 5k7bjl.edge-assets.ru
-  client-fingerprint: chrome
-  network: xhttp
-- name: 美国+Xerox
+  servername: 78-17-208-185.sslip.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o
+    short-id: 3db7a121449d89da
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 未知 VLESS-20 | free-nodes
+  type: vless
+  server: 89.40.1.66
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
+- name: 🇱🇹LT_2
   type: vless
   server: 13.141.36.121
   port: 443
@@ -94,68 +154,64 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: bdc5a0t.lt1.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-- name: 塞舌尔
+- name: 未知 VLESS-21 | free-nodes
   type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  server: 94.228.222.89
+  port: 443
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: api-v1-6b10251e.vmagnum.win
-  client-fingerprint: firefox
-- name: FR VLESS-03 | free-nodes
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+- name: 🇱🇹LT_1
   type: vless
-  server: 104.224.47.81
+  server: 45.15.179.54
   port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: crops-video.download
-  client-fingerprint: firefox
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: 未知 VLESS-34 | free-nodes
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 未知 SS-04 | free-nodes
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: DE SS-48 | free-nodes
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱NL_7
   type: vless
-  server: fin1.nfnpx.online
+  server: 8d3887t.nl25.h1clayd.shop
   port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: fin1.nfnpx.online
+  servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: firefox
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-- name: 未知 VLESS-32 | free-nodes
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: HK HY2-38 | free-nodes
-  type: hysteria2
-  server: 45.196.221.231
-  port: 50568
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
 - name: DE SS-52 | free-nodes
   type: ss
   server: 202.50.253.54
@@ -163,13 +219,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US HY2-40 | free-nodes
-  type: hysteria2
-  server: 108.181.17.92
-  port: 51993
-  password: 2c366360-0333-4738-9423-6d5b378e3594
+- name: 🇳🇱NL_1
+  type: vless
+  server: 196.240.4.23
+  port: 443
+  uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+  udp: true
+  tls: true
   skip-cert-verify: true
-  sni: api.push.apple.com
+  servername: 0a6d793d.ferrin.uk
+  client-fingerprint: chrome
+  network: xhttp
 - name: US VLESS-58 | free-nodes
   type: vless
   server: 107.172.214.195
@@ -183,54 +243,19 @@ proxies:
   client-fingerprint: firefox
   reality-opts:
     public-key: jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo
-- name: DE VLESS-23 | free-nodes
+- name: 塞舌尔
   type: vless
-  server: 92.243.74.21
+  server: 196.242.3.9
   port: 443
-  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: gm2.omgcloud.ru
-  client-fingerprint: edge
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: firefox
   reality-opts:
-    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
-- name: DE SS-48 | free-nodes
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 未知 VLESS-13 | free-nodes
-  type: vless
-  server: 196.196.149.13
-  port: 25661
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: drive-spain.peregrine-sub.net
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
-    short-id: 515609a16c7e755d
-- name: DE SS-51 | free-nodes
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 未知 SS-05 | free-nodes
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -239,49 +264,49 @@ proxy-groups:
   - ⚠️ 以下为公益节点，非黑曜
   - '⚡ 黑曜付费专线: lxhei.top'
   - '🍎 美区ID: jikezhan.xyz'
-  - 未知 SS-01 | free-nodes
-  - 未知 HY2-42 | free-nodes
-  - 未知 VLESS-46 | free-nodes
-  - HK HY2-28 | free-nodes
-  - 未知 VLESS-10 | free-nodes
-  - RU VLESS-45 | free-nodes
-  - 美国+Xerox
-  - 塞舌尔
-  - FR VLESS-03 | free-nodes
-  - 未知 VLESS-34 | free-nodes
-  - 未知 VLESS-32 | free-nodes
-  - HK HY2-38 | free-nodes
-  - DE SS-52 | free-nodes
+  - 未知 VLESS-02 | free-nodes
+  - DE HY2-16 | free-nodes
+  - DE VLESS-14 | free-nodes
+  - 未知 VLESS-22 | free-nodes
+  - 爱沙尼亚
+  - 🇺🇸US_12
   - US HY2-40 | free-nodes
-  - US VLESS-58 | free-nodes
-  - DE VLESS-23 | free-nodes
+  - JP VLESS-27 | free-nodes
+  - 🇫🇷FR_5
+  - 未知 VLESS-20 | free-nodes
+  - 🇱🇹LT_2
+  - 未知 VLESS-21 | free-nodes
+  - 🇱🇹LT_1
+  - 未知 SS-04 | free-nodes
   - DE SS-48 | free-nodes
-  - 未知 VLESS-13 | free-nodes
-  - DE SS-51 | free-nodes
-  - 未知 SS-05 | free-nodes
+  - 🇳🇱NL_7
+  - DE SS-52 | free-nodes
+  - 🇳🇱NL_1
+  - US VLESS-58 | free-nodes
+  - 塞舌尔
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - 未知 SS-01 | free-nodes
-  - 未知 HY2-42 | free-nodes
-  - 未知 VLESS-46 | free-nodes
-  - HK HY2-28 | free-nodes
-  - 未知 VLESS-10 | free-nodes
-  - RU VLESS-45 | free-nodes
-  - 美国+Xerox
-  - 塞舌尔
-  - FR VLESS-03 | free-nodes
-  - 未知 VLESS-34 | free-nodes
-  - 未知 VLESS-32 | free-nodes
-  - HK HY2-38 | free-nodes
-  - DE SS-52 | free-nodes
+  - 未知 VLESS-02 | free-nodes
+  - DE HY2-16 | free-nodes
+  - DE VLESS-14 | free-nodes
+  - 未知 VLESS-22 | free-nodes
+  - 爱沙尼亚
+  - 🇺🇸US_12
   - US HY2-40 | free-nodes
-  - US VLESS-58 | free-nodes
-  - DE VLESS-23 | free-nodes
+  - JP VLESS-27 | free-nodes
+  - 🇫🇷FR_5
+  - 未知 VLESS-20 | free-nodes
+  - 🇱🇹LT_2
+  - 未知 VLESS-21 | free-nodes
+  - 🇱🇹LT_1
+  - 未知 SS-04 | free-nodes
   - DE SS-48 | free-nodes
-  - 未知 VLESS-13 | free-nodes
-  - DE SS-51 | free-nodes
-  - 未知 SS-05 | free-nodes
+  - 🇳🇱NL_7
+  - DE SS-52 | free-nodes
+  - 🇳🇱NL_1
+  - US VLESS-58 | free-nodes
+  - 塞舌尔
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
