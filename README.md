@@ -2,7 +2,7 @@
 
 > 免费节点订阅项目，提供 Clash YAML 与 Base64 通用订阅格式。节点可用性以实际检测结果为准。
 
-**最后更新时间：** <!-- LAST_UPDATED -->2026-12-09 08:00<!-- /LAST_UPDATED -->
+**最后更新时间：** <!-- LAST_UPDATED -->2026-12-10 08:00<!-- /LAST_UPDATED -->
 
 ---
 
@@ -14,16 +14,16 @@
 本次更新共收录 **Clash 节点 20 个**、**通用节点 20 个**（下方仅展示前 10 条预览，完整节点请使用订阅链接）：
 
 ```text
-vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@177.3.209.36:443?security=tls&type=ws&path=%2Fws-direct-se3&host=se3.mmgse.dynv6.net&packetEncoding=xudp&alpn=http%2F1.1&sni=se3.mmgse.dynv6.net&fp=chrome&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-10%20%7C%20free-nodes
-vless://7b8574b6-a770-4977-bf04-4c31177f50f0@144.31.174.7:2083?security=tls&type=ws&path=%2Fvless-ws&packetEncoding=xudp&alpn=http%2F1.1&sni=onecloudstream.com&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1NL_1
-vless://e7a235f3-0255-4b62-9155-53d1fcb79e2e@u3.205550555.xyz:443?security=tls&type=httpupgrade&path=%2Fm8KeSXMiVCuEBVozMsGN766ZWk&host=u3.205550555.xyz&packetEncoding=none&alpn=http%2F1.1&sni=u3.205550555.xyz&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@164.5.225.118:443?security=reality&type=tcp&packetEncoding=xudp&sni=16b245t.us15.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=3cf39a81d92c6ad4&pbk=LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc&encryption=none#US%20VLESS-31%20%7C%20free-nodes
-vless://ca416814-a49f-4994-8558-b0475df6b217@46.8.220.11:443?security=reality&type=tcp&packetEncoding=xudp&sni=tvsportslive.fr&fp=chrome&sid=4a6efd81&pbk=xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q&encryption=none#FR%20VLESS-15%20%7C%20free-nodes
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%2BAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
-hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:51768?insecure=1&sni=iosapps.itunes.apple.com#US%20HY2-39%20%7C%20free-nodes
-vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&type=tcp&packetEncoding=xudp&sni=aa4de5t.se-p1.hopnode.icu&fp=chrome&flow=xtls-rprx-vision&sid=227f99523234d6c5&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&encryption=none#%F0%9F%87%B8%F0%9F%87%AASE_1
-vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?security=reality&type=tcp&packetEncoding=xudp&sni=www.github.com&fp=firefox&flow=xtls-rprx-vision&sid=10e6b484e4ec&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&encryption=none#%E2%9D%93Other_4
-vless://3fca127d-f515-4afe-8742-32478fc784e4@us-tube-01.kolhoz.fuck-rkn.xyz:443?security=reality&type=tcp&packetEncoding=xudp&sni=crops-video.download&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none#FR%20VLESS-12%20%7C%20free-nodes
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@164.5.225.119:443?security=reality&type=tcp&packetEncoding=xudp&sni=16b245t.us15.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=3cf39a81d92c6ad4&pbk=LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc#US%20VLESS-33%20%7C%20free-nodes
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&type=raw&packetEncoding=xudp&sni=6eceedt.tr2.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=35743ad235e9b7aa&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY#%F0%9F%87%B9%F0%9F%87%B7TR_3
+vless://3fca127d-f515-4afe-8742-32478fc784e4@104.224.47.81:443?security=reality&type=tcp&packetEncoding=none&sni=crops-video.download&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#FR%20VLESS-03%20%7C%20free-nodes
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt4.h1clayd.click&fp=chrome&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#%F0%9F%87%B1%F0%9F%87%B9LT_1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%E6%9C%AA%E7%9F%A5%20SS-01%20%7C%20free-nodes
+vless://09a07693-f802-4607-ba0a-472f1370d123@homestead-walloping.sports-streams.org:443?security=reality&type=xhttp&path=%2F&host=rss.worldoftanks.asia&packetEncoding=xudp&sni=rss.worldoftanks.asia&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&mode=auto&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_2
+vless://6b6348fa-990e-4911-ae5d-69e8341ab831@185.223.57.105:443?security=reality&type=grpc&mode=gun&serviceName=a27238d690f1&packetEncoding=none&sni=b7fc52g.fi16.safetunn.shop&fp=firefox&sid=7876171ef1d2a639&pbk=gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo#%F0%9F%87%AB%F0%9F%87%AEFI_1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-51%20%7C%20free-nodes
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&type=tcp&packetEncoding=xudp&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&sid=3c32e1d148f1b29c&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&encryption=none#%F0%9F%87%B3%F0%9F%87%B1NL_6
+hysteria2://8b1faf91-b14b-49fb-8b48-5e836d1969ce@192.9.179.140:51000?insecure=1&sni=cn.cremedelamer.com#%E6%9C%AA%E7%9F%A5%20HY2-25%20%7C%20free-nodes
 ```
 <!-- NODES_END -->
 
